@@ -1,0 +1,1569 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.obolibrary.org/obo/> .
+@prefix ns2: <urn:ontology-explorer:visual:> .
+@prefix ns3: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix ns4: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix ns5: <http://spinrdf.org/spin#> .
+@prefix oe_source: <urn:ontology-explorer:source:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix ssn: <http://www.w3.org/ns/ssn/> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://foodie-cloud.com/model/foodie#Intervention> a owl:Class ;
+    owl:equivalentClass <https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<http://foodie-cloud.com/model/foodie#Plot> a owl:Class ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:AGRO_00000408 a owl:Class ;
+    rdfs:label "manual irrigation"@en ;
+    ns1:IAO_0000115 "Irrigation method based on manual intervention."@en ;
+    rdfs:subClassOf ns1:AGRO_00000054 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:AGRO_00010034 a owl:Class ;
+    rdfs:label "localized irrigation date"^^xsd:string ;
+    ns1:IAO_0000115 "The time of a localized irrigation process"^^xsd:string ;
+    rdfs:subClassOf ns1:AGRO_00010126 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:AGRO_00010035 a owl:Class ;
+    rdfs:label "sprinkler irrigation date"^^xsd:string ;
+    ns1:IAO_0000115 "The time of a sprinkler irrigation process"^^xsd:string ;
+    rdfs:subClassOf ns1:AGRO_00010126 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:AGRO_00010036 a owl:Class ;
+    rdfs:label "sub-irrigation date"^^xsd:string ;
+    ns1:IAO_0000115 "The time of a sub-irrigation process"^^xsd:string ;
+    rdfs:subClassOf ns1:AGRO_00010126 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:AGRO_00010037 a owl:Class ;
+    rdfs:label "surface irrigation date"^^xsd:string ;
+    ns1:IAO_0000115 "The time of a surface irrigation process"^^xsd:string ;
+    rdfs:subClassOf ns1:AGRO_00010126 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:ENVO_00000078 a owl:Class ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:FOODON_03302112 a owl:Class ;
+    rdfs:label "apple soda"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000428 ;
+    ns3:hasDbXref <https://bioregistry.io/reference/siren:F2112> ;
+    rdfs:comment """SIREN DB annotation:
+* liquid, low viscosity, with no visible particles FOODON:03430123
+* ingredient: sucrose CHEBI:17992
+* artificially carbonated FOODON:03460109
+* ingredient: flavoring or taste ingredient added FOODON:03460117
+* ingredient: color added FOODON:03460150"""@en ;
+    rdfs:subClassOf ns1:FOODON_00002137 ;
+    oe_source:file "FoodOn" ;
+    oe_source:layer "FoodOn" ;
+    oe_source:ontology ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:FOODON_03411266 a owl:Class ;
+    rdfs:label "FOODON 03411266" ;
+    rdfs:subClassOf ns1:NCBITaxon_89151 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:FOODON_03411439 a owl:Class ;
+    rdfs:label "FOODON 03411439" ;
+    rdfs:subClassOf ns1:NCBITaxon_89151 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:FOODON_03412072 a owl:Class ;
+    rdfs:label "FOODON 03412072" ;
+    rdfs:subClassOf ns1:NCBITaxon_3716 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:FOODON_03413355 a owl:Class ;
+    rdfs:label "FOODON 03413355" ;
+    rdfs:subClassOf ns1:NCBITaxon_3716 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:IAO_0000111 a owl:AnnotationProperty ;
+    rdfs:label "editor preferred label",
+        "editor preferred term",
+        "editor preferred term~editor preferred label",
+        "editor preferred label"@en,
+        "editor preferred term"@en ;
+    ns1:IAO_0000111 "editor preferred label",
+        "editor preferred term",
+        "editor preferred term~editor preferred label",
+        "editor preferred label"@en,
+        "editor preferred term"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "The concise, meaningful, and human-friendly name for a class or property preferred by the ontology developers. (US-English)"@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:IAO_0000112 a owl:AnnotationProperty ;
+    rdfs:label "example of usage"@en ;
+    ns1:IAO_0000111 "example of usage"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "A phrase describing how a term should be used and/or a citation to a work which uses it. May also include other kinds of examples that facilitate immediate understanding, such as widely know prototypes or instances of a class, or cases where a relation is said to hold."@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:IAO_0000114 a owl:AnnotationProperty ;
+    rdfs:label "has curation status",
+        "has curation status"@en ;
+    ns1:IAO_0000111 "has curation status"@en ;
+    ns1:IAO_0000117 "PERSON:Alan Ruttenberg"@en,
+        "PERSON:Bill Bug"@en,
+        "PERSON:Melanie Courtot"@en ;
+    ns1:IAO_0000119 "OBI_0000281"@en ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:IAO_0000116 a owl:AnnotationProperty ;
+    rdfs:label "editor note"@en ;
+    ns1:IAO_0000111 "editor note"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "An administrative note intended for its editor. It may not be included in the publication version of the ontology, so it should contain nothing necessary for end users to understand the ontology."@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obofoundry.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:IAO_0000117 a owl:AnnotationProperty ;
+    rdfs:label "term editor"@en ;
+    ns1:IAO_0000111 "term editor"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "Name of editor entering the term in the file. The term editor is a point of contact for information regarding the term. The term editor may be, but is not always, the author of the definition, which may have been worked upon by several people"@en ;
+    ns1:IAO_0000116 "20110707, MC: label update to term editor and definition modified accordingly. See https://github.com/information-artifact-ontology/IAO/issues/115."@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:IAO_0000119 a owl:AnnotationProperty ;
+    rdfs:label "definition source",
+        "definition_source",
+        "definition source"@en ;
+    ns1:IAO_0000111 "definition source"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en,
+        "formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w",
+        "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w"@en,
+        "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:IAO_0000412 a owl:AnnotationProperty ;
+    rdfs:label "imported from"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000125 ;
+    ns1:IAO_0000115 "For external terms/classes, the ontology from which the term was imported"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    oe_source:file "FoodOn" ;
+    oe_source:ontology ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:PATO_0000033 rdfs:subClassOf sosa:ObservableProperty ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns3:hasDbXref a owl:AnnotationProperty ;
+    rdfs:label "database_cross_reference" ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+rdfs:comment a owl:AnnotationProperty ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+rdfs:label a owl:AnnotationProperty ;
+    rdfs:label "label",
+        "label"@en ;
+    ns1:IAO_0000111 "label",
+        "label"@en ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+foaf:Person a owl:Class ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc-new/certificateConformityAssessmentOrganization> a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Certificate Conformity Assessment Organization"@en ;
+    rdfs:comment "The organisation that has assessed the conformity of the object (e.g. product, asset, container), party or location to the certification standard."@en ;
+    rdfs:domain <https://gs1.org/voc/CertificationDetails> ;
+    rdfs:isDefinedBy <https://gs1.org/voc/> ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#ConformityAssessmentOrganization> ;
+    ns4:term_status "proposed" .
+
+<https://gs1.org/voc-new/productPurpose> a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Product Purpose"@en ;
+    rdfs:comment "1: This property expresses the purpose for which a product that is cultivated is meant, e.g. industrial processing or private consumption"@en,
+        "2: For now, this is modelled for simplicity as a string that contains the purpose of the product. In the future, this can be replaced by a class ProductPurpose with more properties than just the name."@en ;
+    rdfs:domain <https://gs1.org/voc/Product> ;
+    rdfs:isDefinedBy <https://gs1.org/voc/> ;
+    rdfs:range rdf:langString ;
+    ns4:term_status "proposed" .
+
+<https://gs1.org/voc/AllergenTypeCode> a owl:Class ;
+    rdfs:label "Allergen type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/AnatomicalFormCode> a owl:Class ;
+    rdfs:label "Anatomical form code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/CertificationStatus> a owl:Class ;
+    rdfs:label "Certification status" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/CheeseFirmnessCode> a owl:Class ;
+    rdfs:label "Cheese firmness code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/ColourCodeListCode> a owl:Class ;
+    rdfs:label "Colour code list code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/ConsumerLifestageCode> a owl:Class ;
+    rdfs:label "Consumer lifestage code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/ConsumerSalesConditionsCode> a owl:Class ;
+    rdfs:label "Consumer sales conditions code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/DietTypeCode> a owl:Class ;
+    rdfs:label "Diet type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/DiscountTypeCode> a owl:Class ;
+    rdfs:label "Discount type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/FoodBeverageRefrigerationClaimCode> a owl:Class ;
+    rdfs:label "Food beverage refrigeration claim code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/FootwearFasteningTypeCode> a owl:Class ;
+    rdfs:label "Footwear fastening type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/FreshOrSeawaterFarmedCode> a owl:Class ;
+    rdfs:label "Fresh or seawater farmed code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/GrowingMethodCode> a owl:Class ;
+    rdfs:label "Growing method code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/LevelOfContainmentCode> a owl:Class ;
+    rdfs:label "Level of containment code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/MaturationMethodCode> a owl:Class ;
+    rdfs:label "Maturation method code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/MeasurementPrecisionCode> a owl:Class ;
+    rdfs:label "Measurement precision code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/MeasurementType> a owl:Class ;
+    rdfs:label "Measurement type" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/NonbinaryLogicCode> a owl:Class ;
+    rdfs:label "Nonbinary logic code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/NutrientBasisQuantityCode> a owl:Class ;
+    rdfs:label "Nutrient basis quantity code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/NutritionalClaimTypeCode> a owl:Class ;
+    rdfs:label "Nutritional claim type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/OfferRedemptionTypeCode> a owl:Class ;
+    rdfs:label "Offer redemption type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/OrganizationRoleType> a owl:Class ;
+    rdfs:label "Organization role type" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingFeatureCode> a owl:Class ;
+    rdfs:label "Packaging feature code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingFunctionCode> a owl:Class ;
+    rdfs:label "Packaging function code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingMarkedDietAllergenCode> a owl:Class ;
+    rdfs:label "Packaging marked diet allergen code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingMarkedFreeFromCode> a owl:Class ;
+    rdfs:label "Packaging marked free from code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingMarkedLabelAccreditationCode> a owl:Class ;
+    rdfs:label "Packaging marked label accreditation code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingMaterialTypeCode> a owl:Class ;
+    rdfs:label "Packaging material type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingRecyclingProcessTypeCode> a owl:Class ;
+    rdfs:label "Packaging recycling process type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingRecyclingSchemeCode> a owl:Class ;
+    rdfs:label "Packaging recycling scheme code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PackagingShapeCode> a owl:Class ;
+    rdfs:label "Packaging shape code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PaymentMethod> a owl:Class ;
+    rdfs:label "Payment method" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PreparationTypeCode> a owl:Class ;
+    rdfs:label "Preparation type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/PreservationTechniqueCode> a owl:Class ;
+    rdfs:label "Preservation technique code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/ProductYieldTypeCode> a owl:Class ;
+    rdfs:label "Product yield type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/ReferencedFileTypeCode> a owl:Class ;
+    rdfs:label "Referenced file type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SeasonParameterCode> a owl:Class ;
+    rdfs:label "Season parameter code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SecurityMarking> a owl:Class ;
+    rdfs:label "Security marking" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SensorAlertType> a owl:Class ;
+    rdfs:label "Sensor alert type" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SharpnessOfCheeseCode> a owl:Class ;
+    rdfs:label "Sharpness of cheese code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SizeGroupCode> a owl:Class ;
+    rdfs:label "Size group code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SizeSystemCode> a owl:Class ;
+    rdfs:label "Size system code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SizeTypeCode> a owl:Class ;
+    rdfs:label "Size type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SourceAnimalCode> a owl:Class ;
+    rdfs:label "Source animal code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/SportingActivityTypeCode> a owl:Class ;
+    rdfs:label "Sporting activity type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/TargetConsumerGenderCode> a owl:Class ;
+    rdfs:label "Target consumer gender code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/TradeChannelCode> a owl:Class ;
+    rdfs:label "Trade channel code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/UpperTypeCode> a owl:Class ;
+    rdfs:label "Upper type code" ;
+    rdfs:subClassOf <https://gs1.org/voc/TypeCode> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/certificationAgency> rdfs:comment "gs1-new: We propose to replace the range of this property from a string to the class of certificate standard owners. For now, we have added the class ploutos:CertificateStandardOwner to the range."@en ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner> .
+
+<https://gs1.org/voc/certificationAgencyURL> rdfs:comment "gs1-new: We propose to change the range to a string instead of an organization. The gs1:certificationAgency needs to have the range of the class of organizations that own a certification standard. This property only needs to point to a string containing the URL of the organization. For now, we added xsd:string to the range."@en ;
+    rdfs:range xsd:string .
+
+<https://gs1.org/voc/certificationIdentification> rdfs:comment "gs1-new: We propose to replace the range of this property from a string to the class of certificate identifiers. For now, we have added the class ploutos:AuthoritySpecificCertificateIdentifier to the range."@en ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificCertificateIdentifier> .
+
+<https://gs1.org/voc/certificationStandard> rdfs:comment "gs1-new: We assume that this property relates to the specific certification scheme that was used to check whether the certificate could be issued, e.g., GlobalGAP General Regulations, GlobalGAP Integrated Farm Assurance Control Points & Compliance Criteria version 5.2 for Crops - Fruit & Vegetables"@en .
+
+<https://gs1.org/voc/certificationSubject> rdfs:comment "gs1-new: We assume that this property relates to the object that was the target for certification, i.e. a system, process or product. In the food chain, this is usually a product for which all the production systems, processes and procedures have to be checked according to the certification scheme" .
+
+<https://saref.etsi.org/saref4agri-new/hasFuelConsumption> a owl:DatatypeProperty ;
+    rdfs:label "has fuel consumption" ;
+    rdfs:comment "this property indicates the amount of fuel that is used by a machine or during an operation on a parcel in litres" ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <https://saref.etsi.org/saref4agri-new/AgriculturalMachine> <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> ) ] ;
+    rdfs:range xsd:float .
+
+<https://saref.etsi.org/saref4agri-new/hasGreenhouseGasEmissionEstimationFormula> a owl:DatatypeProperty ;
+    rdfs:label "has greenhouse gas emission estimation formula" ;
+    rdfs:comment "This property indicates the formula that is used to estimate the total greenhouse gas emission of a farm during a time period of usually a year. The emission is expressed in terms of the amount of kilograms of carbon equivalent per ton of product produced by the farm." ;
+    rdfs:domain sosa:Procedure ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri/Farmer> rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri/isMemberOf> ;
+            owl:someValuesFrom <https://saref.etsi.org/saref4agri-new/FarmAssociation> ] ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri/Soil> rdfs:comment "s4agri-new: This class represents all kinds of soil. Soil is an environmental material which is primarily composed of minerals, varying proportions of sand, silt, and clay, organic material such as humus, gases, liquids, and a broad range of resident micro- and macroorganisms."@en ;
+    rdfs:subClassOf ns1:ENVO_00001998 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri/WateringSystem> rdfs:comment "s4agri-new: This concept should be renamed to s4agri:IrrigationSystem. We added the class s4agri:IrrigationSystem, so this s4agri:WateringSystem can be removed"@en .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-1> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-2> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-3> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-1> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-2> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-3> a owl:NamedIndividual ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common> a owl:Ontology ;
+    ns5:imports <http://topbraid.org/spin/owlrl-all> ;
+    owl:imports ns1:envo.owl,
+        ns1:foodon.owl,
+        <http://www.ontology-of-units-of-measure.org/resource/om-2/>,
+        <http://www.w3.org/2002/07/owl>,
+        <http://www.w3.org/2006/time>,
+        <http://www.w3.org/ns/org.ttl>,
+        sosa:,
+        ssn:,
+        <https://bimerr.iot.linkeddata.es/def/weather>,
+        <https://gs1.org/voc/>,
+        <https://saref.etsi.org/saref4agri/v1.1.2/> .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#CuttingOperation> a owl:Class ;
+    rdfs:comment "This class represents the set of operations to for cutting a product in pieces for further processing. It is a specific ProductOperation." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#ENVO_00001998_1> a ns1:ENVO_00001998 ;
+    rdfs:label "ENVO 00001998 1" ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#FoodCompany> a owl:Class ;
+    rdfs:label "Food company" ;
+    rdfs:comment "The class represents all companies that process food or produce food products" ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#HarvestingOperation> a owl:Class ;
+    rdfs:label "Harvesting operation" ;
+    rdfs:comment "1: This class represents the set of operations to harvest a product from the land of a farm. ",
+        "2: It is a ProductOperation in the sense that it has as input the tree, plant or crop that has produced fruits or vegetables that are ripe for harvesting and as output the harvested fruits/vegetables",
+        "3: It is a CropManagementOperation in the sense that it is the last operation to manage the in a crop cycle on a parcel" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/isProducedPer> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasProducedYield> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation>,
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PackagingOperation> a owl:Class ;
+    rdfs:comment "This class represents the set of operations to package a product into a larger compound. Packaging is the activity of enclosing or protecting products for distribution, storage, sale, and use. It is a specific ProductOperation." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PhenologyMonitoringOperation> a owl:Class ;
+    rdfs:label "Phenology monitoring operation" ;
+    rdfs:comment "This is the class of operations that are executed to monitor the phenological stage of the crop on a parcel." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PloughingOperation> a owl:Class ;
+    rdfs:label "Ploughing operation" ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#SprayingOperation> a owl:Class ;
+    rdfs:label "Spraying operation" ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#isTechnicallyAuthorizedByDocument> a owl:DatatypeProperty ;
+    rdfs:label "is technically authorized by document" ;
+    rdfs:comment "This property indicates the link to a document that techincally authorizes a chemical control operation" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation> ;
+    rdfs:range xsd:string .
+
+<urn:ontology-explorer:project:workspace> ns2:layout "{\"positions\":{\"http://foodie-cloud.com/model/foodie#Intervention\":{\"x\":-402,\"y\":316},\"http://foodie-cloud.com/model/foodie#Plot\":{\"x\":434,\"y\":-46},\"http://purl.obolibrary.org/obo/AGRO_00000054\":{\"x\":-384,\"y\":-819},\"http://purl.obolibrary.org/obo/AGRO_00000408\":{\"x\":-181,\"y\":-645},\"http://purl.obolibrary.org/obo/AGRO_00000409\":{\"x\":-93,\"y\":-896},\"http://purl.obolibrary.org/obo/AGRO_00010034\":{\"x\":-903,\"y\":-348},\"http://purl.obolibrary.org/obo/AGRO_00010035\":{\"x\":-533,\"y\":-383},\"http://purl.obolibrary.org/obo/AGRO_00010036\":{\"x\":-932,\"y\":26},\"http://purl.obolibrary.org/obo/AGRO_00010037\":{\"x\":-799,\"y\":125},\"http://purl.obolibrary.org/obo/AGRO_00010126\":{\"x\":-738,\"y\":-161},\"http://purl.obolibrary.org/obo/ENVO_00000074\":{\"x\":473,\"y\":717},\"http://purl.obolibrary.org/obo/ENVO_00000078\":{\"x\":591,\"y\":155},\"http://purl.obolibrary.org/obo/ENVO_00000114\":{\"x\":-551,\"y\":200},\"http://purl.obolibrary.org/obo/ENVO_00000470\":{\"x\":186,\"y\":720},\"http://purl.obolibrary.org/obo/ENVO_00001998\":{\"x\":-555,\"y\":629},\"http://purl.obolibrary.org/obo/ENVO_01000267\":{\"x\":-663,\"y\":72},\"http://purl.obolibrary.org/obo/FOODON_00002137\":{\"x\":-853,\"y\":259},\"http://purl.obolibrary.org/obo/FOODON_03302112\":{\"x\":-635,\"y\":443},\"http://purl.obolibrary.org/obo/FOODON_03411266\":{\"x\":-373,\"y\":656},\"http://purl.obolibrary.org/obo/FOODON_03411439\":{\"x\":-451,\"y\":772},\"http://purl.obolibrary.org/obo/FOODON_03412072\":{\"x\":792,\"y\":508},\"http://purl.obolibrary.org/obo/FOODON_03413355\":{\"x\":679,\"y\":499},\"http://purl.obolibrary.org/obo/IAO_0000104\":{\"x\":-631,\"y\":-648},\"http://purl.obolibrary.org/obo/NCBITaxon_3716\":{\"x\":870,\"y\":248},\"http://purl.obolibrary.org/obo/NCBITaxon_89151\":{\"x\":-163,\"y\":866},\"http://purl.obolibrary.org/obo/PATO_0000033\":{\"x\":549,\"y\":-752},\"http://purl.obolibrary.org/obo/PATO_0000165\":{\"x\":-455,\"y\":-314},\"http://purl.obolibrary.org/obo/PO_0000003\":{\"x\":-247,\"y\":-802},\"http://www.w3.org/2002/07/owl#Thing\":{\"x\":-577,\"y\":-233},\"http://www.w3.org/ns/sosa/ObservableProperty\":{\"x\":257,\"y\":-731},\"http://www.w3.org/ns/ssn/System\":{\"x\":-394,\"y\":-641},\"http://xmlns.com/foaf/0.1/Agent\":{\"x\":-90,\"y\":560},\"http://xmlns.com/foaf/0.1/Person\":{\"x\":287,\"y\":-144},\"https://gs1.org/voc/AllergenTypeCode\":{\"x\":181,\"y\":-335},\"https://gs1.org/voc/AnatomicalFormCode\":{\"x\":621,\"y\":403},\"https://gs1.org/voc/CertificationStatus\":{\"x\":570,\"y\":-113},\"https://gs1.org/voc/CheeseFirmnessCode\":{\"x\":-7,\"y\":353},\"https://gs1.org/voc/ColourCodeListCode\":{\"x\":820,\"y\":185},\"https://gs1.org/voc/ConsumerLifestageCode\":{\"x\":776,\"y\":279},\"https://gs1.org/voc/ConsumerSalesConditionsCode\":{\"x\":438,\"y\":-401},\"https://gs1.org/voc/DietTypeCode\":{\"x\":121,\"y\":519},\"https://gs1.org/voc/DiscountTypeCode\":{\"x\":22,\"y\":534},\"https://gs1.org/voc/FoodBeverageRefrigerationClaimCode\":{\"x\":338,\"y\":-357},\"https://gs1.org/voc/FootwearFasteningTypeCode\":{\"x\":114,\"y\":363},\"https://gs1.org/voc/FreshOrSeawaterFarmedCode\":{\"x\":536,\"y\":-396},\"https://gs1.org/voc/GrowingMethodCode\":{\"x\":710,\"y\":198},\"https://gs1.org/voc/LevelOfContainmentCode\":{\"x\":488,\"y\":-197},\"https://gs1.org/voc/MaturationMethodCode\":{\"x\":-223,\"y\":104},\"https://gs1.org/voc/MeasurementPrecisionCode\":{\"x\":682,\"y\":-135},\"https://gs1.org/voc/MeasurementType\":{\"x\":614,\"y\":-320},\"https://gs1.org/voc/NonbinaryLogicCode\":{\"x\":268,\"y\":-289},\"https://gs1.org/voc/NutrientBasisQuantityCode\":{\"x\":-247,\"y\":-87},\"https://gs1.org/voc/NutritionalClaimTypeCode\":{\"x\":-151,\"y\":441},\"https://gs1.org/voc/OfferRedemptionTypeCode\":{\"x\":-108,\"y\":358},\"https://gs1.org/voc/Organization\":{\"x\":-361,\"y\":-201},\"https://gs1.org/voc/OrganizationRoleType\":{\"x\":588,\"y\":-217},\"https://gs1.org/voc/PackagingFeatureCode\":{\"x\":873,\"y\":-2},\"https://gs1.org/voc/PackagingFunctionCode\":{\"x\":-280,\"y\":16},\"https://gs1.org/voc/PackagingMarkedDietAllergenCode\":{\"x\":843,\"y\":94},\"https://gs1.org/voc/PackagingMarkedFreeFromCode\":{\"x\":56,\"y\":-202},\"https://gs1.org/voc/PackagingMarkedLabelAccreditationCode\":{\"x\":722,\"y\":100},\"https://gs1.org/voc/PackagingMaterialTypeCode\":{\"x\":621,\"y\":-33},\"https://gs1.org/voc/PackagingRecyclingProcessTypeCode\":{\"x\":-53,\"y\":465},\"https://gs1.org/voc/PackagingRecyclingSchemeCode\":{\"x\":-101,\"y\":263},\"https://gs1.org/voc/PackagingShapeCode\":{\"x\":65,\"y\":-343},\"https://gs1.org/voc/PaymentMethod\":{\"x\":655,\"y\":283},\"https://gs1.org/voc/PreparationTypeCode\":{\"x\":711,\"y\":364},\"https://gs1.org/voc/PreservationTechniqueCode\":{\"x\":136,\"y\":-419},\"https://gs1.org/voc/ProductYieldTypeCode\":{\"x\":140,\"y\":-244},\"https://gs1.org/voc/ReferencedFileTypeCode\":{\"x\":347,\"y\":-454},\"https://gs1.org/voc/SeasonParameterCode\":{\"x\":188,\"y\":439},\"https://gs1.org/voc/SecurityMarking\":{\"x\":686,\"y\":-233},\"https://gs1.org/voc/SensorAlertType\":{\"x\":245,\"y\":-426},\"https://gs1.org/voc/SharpnessOfCheeseCode\":{\"x\":505,\"y\":-301},\"https://gs1.org/voc/SizeGroupCode\":{\"x\":-267,\"y\":255},\"https://gs1.org/voc/SizeSystemCode\":{\"x\":-11,\"y\":-286},\"https://gs1.org/voc/SizeTypeCode\":{\"x\":11,\"y\":-119},\"https://gs1.org/voc/SourceAnimalCode\":{\"x\":-299,\"y\":150},\"https://gs1.org/voc/SportingActivityTypeCode\":{\"x\":51,\"y\":437},\"https://gs1.org/voc/TargetConsumerGenderCode\":{\"x\":-210,\"y\":337},\"https://gs1.org/voc/TradeChannelCode\":{\"x\":403,\"y\":-280},\"https://gs1.org/voc/TypeCode\":{\"x\":293,\"y\":-24},\"https://gs1.org/voc/UpperTypeCode\":{\"x\":-179,\"y\":207},\"https://saref.etsi.org/saref4agri-new/AgriculturalMachine\":{\"x\":-478,\"y\":96},\"https://saref.etsi.org/saref4agri-new/CropCycle\":{\"x\":-727,\"y\":-429},\"https://saref.etsi.org/saref4agri-new/FarmAssociation\":{\"x\":-301,\"y\":487},\"https://saref.etsi.org/saref4agri-new/IrrigationSystem\":{\"x\":-624,\"y\":-427},\"https://saref.etsi.org/saref4agri/Crop\":{\"x\":-517,\"y\":-678},\"https://saref.etsi.org/saref4agri/Farm\":{\"x\":-323,\"y\":-106},\"https://saref.etsi.org/saref4agri/Farmer\":{\"x\":-94,\"y\":722},\"https://saref.etsi.org/saref4agri/Parcel\":{\"x\":-625,\"y\":-88},\"https://saref.etsi.org/saref4agri/Soil\":{\"x\":-326,\"y\":819},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-1\":{\"x\":35,\"y\":802},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-2\":{\"x\":-207,\"y\":568},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-3\":{\"x\":139,\"y\":203},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-1\":{\"x\":374,\"y\":-719},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-2\":{\"x\":8,\"y\":196},\"https://www.tno.nl/agrifood/data/ploutos/common#cow-meat-part-packaged-3\":{\"x\":-230,\"y\":706},\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\":{\"x\":-363,\"y\":162},\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificCertificateIdentifier\":{\"x\":-737,\"y\":-303},\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\":{\"x\":-505,\"y\":-501},\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier\":{\"x\":-241,\"y\":-481},\"https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner\":{\"x\":-481,\"y\":-170},\"https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation\":{\"x\":188,\"y\":-833},\"https://www.tno.nl/agrifood/ontology/ploutos/common#ConformityAssessmentOrganization\":{\"x\":-538,\"y\":382},\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\":{\"x\":-291,\"y\":12},\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation\":{\"x\":-141,\"y\":-424},\"https://www.tno.nl/agrifood/ontology/ploutos/common#CuttingOperation\":{\"x\":177,\"y\":853},\"https://www.tno.nl/agrifood/ontology/ploutos/common#ENVO_00001998_1\":{\"x\":-751,\"y\":399},\"https://www.tno.nl/agrifood/ontology/ploutos/common#FertilizationOperation\":{\"x\":-488,\"y\":-24},\"https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer\":{\"x\":-276,\"y\":-274},\"https://www.tno.nl/agrifood/ontology/ploutos/common#FoodCompany\":{\"x\":-441,\"y\":469},\"https://www.tno.nl/agrifood/ontology/ploutos/common#HarvestingOperation\":{\"x\":-363,\"y\":460},\"https://www.tno.nl/agrifood/ontology/ploutos/common#IrrigationOperation\":{\"x\":-795,\"y\":-22},\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\":{\"x\":-297,\"y\":344},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PackagingOperation\":{\"x\":308,\"y\":713},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestInterventionOperation\":{\"x\":-83,\"y\":-751},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestMonitoringOperation\":{\"x\":108,\"y\":-613},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestPreventionOperation\":{\"x\":38,\"y\":-707},\"https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide\":{\"x\":-55,\"y\":-620},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PhenologyMonitoringOperation\":{\"x\":-134,\"y\":91},\"https://www.tno.nl/agrifood/ontology/ploutos/common#PloughingOperation\":{\"x\":-699,\"y\":544},\"https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation\":{\"x\":21,\"y\":595},\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\":{\"x\":-655,\"y\":244},\"https://www.tno.nl/agrifood/ontology/ploutos/common#SprayingOperation\":{\"x\":467,\"y\":-665},\"https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial\":{\"x\":-360,\"y\":-515}},\"hiddenLayers\":[],\"scale\":0.44065925526439303,\"view\":{\"x\":182.04456089592423,\"y\":121.1194870169019},\"styles\":[{\"from\":\"http://foodie-cloud.com/model/foodie#Intervention\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"predicate\":\"http://www.w3.org/2002/07/owl#equivalentClass\",\"label\":\"equivalent class\",\"color\":\"#2563EB\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00000054\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00000409\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00000054\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00000408\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00010126\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00010034\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00010126\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00010035\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00010126\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00010036\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/AGRO_00010126\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00010037\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/ENVO_00000074\",\"to\":\"http://purl.obolibrary.org/obo/ENVO_00000470\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/ENVO_00000114\",\"to\":\"https://saref.etsi.org/saref4agri/Parcel\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/ENVO_00001998\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ENVO_00001998_1\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"label\":\"has instance\",\"color\":\"#B45309\",\"dashes\":true},{\"from\":\"http://purl.obolibrary.org/obo/ENVO_00001998\",\"to\":\"https://saref.etsi.org/saref4agri/Soil\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/FOODON_00002137\",\"to\":\"http://purl.obolibrary.org/obo/FOODON_03302112\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/IAO_0000104\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00000054\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/NCBITaxon_3716\",\"to\":\"http://purl.obolibrary.org/obo/FOODON_03412072\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/NCBITaxon_3716\",\"to\":\"http://purl.obolibrary.org/obo/FOODON_03413355\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/NCBITaxon_89151\",\"to\":\"http://purl.obolibrary.org/obo/FOODON_03411266\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/NCBITaxon_89151\",\"to\":\"http://purl.obolibrary.org/obo/FOODON_03411439\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://purl.obolibrary.org/obo/PATO_0000165\",\"to\":\"http://purl.obolibrary.org/obo/AGRO_00010126\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://www.w3.org/2002/07/owl#Thing\",\"to\":\"https://saref.etsi.org/saref4agri-new/AgriculturalMachine\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://www.w3.org/2002/07/owl#Thing\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://www.w3.org/2002/07/owl#Thing\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://www.w3.org/ns/sosa/ObservableProperty\",\"to\":\"http://purl.obolibrary.org/obo/PATO_0000033\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"http://www.w3.org/ns/ssn/System\",\"to\":\"https://saref.etsi.org/saref4agri-new/IrrigationSystem\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/Organization\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#hasAuthoritySpecificOrganisationIdentifier\",\"label\":\"has authority specific organization identifier [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://gs1.org/voc/Organization\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#hasAuthoritySpecificOrganisationIdentifier\",\"label\":\"has authority specific organization identifier [domain/range]\",\"color\":\"#0F766E\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/Organization\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/AllergenTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/AnatomicalFormCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/CertificationStatus\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/CheeseFirmnessCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/ColourCodeListCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/ConsumerLifestageCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/ConsumerSalesConditionsCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/DietTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/DiscountTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/FoodBeverageRefrigerationClaimCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/FootwearFasteningTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/FreshOrSeawaterFarmedCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/GrowingMethodCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/LevelOfContainmentCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/MaturationMethodCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/MeasurementPrecisionCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/MeasurementType\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/NonbinaryLogicCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/NutrientBasisQuantityCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/NutritionalClaimTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/OfferRedemptionTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/OrganizationRoleType\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingFeatureCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingFunctionCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingMarkedDietAllergenCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingMarkedFreeFromCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingMarkedLabelAccreditationCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingMaterialTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingRecyclingProcessTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingRecyclingSchemeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PackagingShapeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PaymentMethod\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PreparationTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/PreservationTechniqueCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/ProductYieldTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/ReferencedFileTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SeasonParameterCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SecurityMarking\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SensorAlertType\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SharpnessOfCheeseCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SizeGroupCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SizeSystemCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SizeTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SourceAnimalCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/SportingActivityTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/TargetConsumerGenderCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/TradeChannelCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://gs1.org/voc/TypeCode\",\"to\":\"https://gs1.org/voc/UpperTypeCode\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://saref.etsi.org/saref4agri-new/CropCycle\",\"to\":\"https://saref.etsi.org/saref4agri/Crop\",\"predicate\":\"https://saref.etsi.org/saref4agri/contains\",\"label\":\"contains [=1]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://saref.etsi.org/saref4agri/Crop\",\"to\":\"http://purl.obolibrary.org/obo/PO_0000003\",\"predicate\":\"http://www.w3.org/2002/07/owl#equivalentClass\",\"label\":\"equivalent class\",\"color\":\"#2563EB\",\"dashes\":false},{\"from\":\"https://saref.etsi.org/saref4agri/Farmer\",\"to\":\"https://saref.etsi.org/saref4agri-new/FarmAssociation\",\"predicate\":\"https://saref.etsi.org/saref4agri/isMemberOf\",\"label\":\"is Member Of [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://saref.etsi.org/saref4agri/Parcel\",\"to\":\"https://saref.etsi.org/saref4agri-new/CropCycle\",\"predicate\":\"https://saref.etsi.org/saref4agri-new/hasCycle\",\"label\":\"has cycle [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://saref.etsi.org/saref4agri/Parcel\",\"to\":\"https://saref.etsi.org/saref4agri-new/IrrigationSystem\",\"predicate\":\"https://saref.etsi.org/saref4agri-new/usesIrrigationSystem\",\"label\":\"uses irrigation system [≤1]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ConformityAssessmentOrganization\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"to\":\"https://saref.etsi.org/saref4agri/Farm\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"to\":\"https://saref.etsi.org/saref4agri-new/FarmAssociation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#FoodCompany\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#isProvidedBy\",\"label\":\"is provided by [=1]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#isProvidedBy\",\"label\":\"is provided by [domain/range]\",\"color\":\"#0F766E\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificCertificateIdentifier\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#usesPesticide\",\"label\":\"uses pesticide [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SprayingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\",\"to\":\"https://saref.etsi.org/saref4agri/Parcel\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#isOperatedOn\",\"label\":\"is operated on [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#HarvestingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PhenologyMonitoringOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestInterventionOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestMonitoringOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestPreventionOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#FertilizationOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#usesFertilizer\",\"label\":\"uses fertilizer [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"http://xmlns.com/foaf/0.1/Agent\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#responsibleAgent\",\"label\":\"responsible Agent [≤1]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"https://saref.etsi.org/saref4agri-new/AgriculturalMachine\",\"predicate\":\"https://saref.etsi.org/saref4agri-new/usesAgriculturalMachinery\",\"label\":\"uses agricultural machinery [≥0]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"https://saref.etsi.org/saref4agri-new/AgriculturalMachine\",\"predicate\":\"https://saref.etsi.org/saref4agri-new/usesAgriculturalMachinery\",\"label\":\"uses agricultural machinery [domain/range]\",\"color\":\"#0F766E\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Operation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PestInterventionOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#CuttingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#HarvestingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PackagingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"to\":\"https://saref.etsi.org/saref4agri/Parcel\",\"predicate\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#isOperatedOn\",\"label\":\"is operated on [some]\",\"color\":\"#DC2626\",\"dashes\":true},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#FertilizationOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#IrrigationOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#PloughingOperation\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false},{\"from\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial\",\"to\":\"https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide\",\"predicate\":\"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\"label\":\"has subtype\",\"color\":\"#475569\",\"dashes\":false}]}" ;
+    ns2:parentVersion "LeGreNi_working_canvas_merged.ttl" ;
+    ns2:projectAuthor "" ;
+    ns2:projectDescription "" ;
+    ns2:projectTitle "LeGreNi_working_canvas_merged" ;
+    ns2:savedAt "2026-12-17T09:43:19.016461+00:00" .
+
+oe_source:extractionMethod a owl:AnnotationProperty .
+
+oe_source:file a owl:AnnotationProperty .
+
+oe_source:layer a owl:AnnotationProperty .
+
+oe_source:ontology a owl:AnnotationProperty .
+
+oe_source:version a owl:AnnotationProperty .
+
+<urn:ontology-explorer:v10:workspace:596dbbee0ea44dd7a31fc77bd3757e5f> a owl:Ontology ;
+    rdfs:label "LeGreNi working fragment"@en ;
+    oe_source:extractionMethod "Selected asserted RDF/OWL axioms; lightweight extraction; no remote imports or inference." ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns2:color a owl:AnnotationProperty .
+
+ns2:hideTypeLink a owl:AnnotationProperty .
+
+ns2:layout a owl:AnnotationProperty .
+
+ns2:parentVersion a owl:AnnotationProperty .
+
+ns2:projectAuthor a owl:AnnotationProperty .
+
+ns2:projectDescription a owl:AnnotationProperty .
+
+ns2:projectTitle a owl:AnnotationProperty .
+
+ns2:savedAt a owl:AnnotationProperty .
+
+ns2:shape a owl:AnnotationProperty .
+
+ns2:size a owl:AnnotationProperty .
+
+ns1:AGRO_00000409 a owl:Class ;
+    rdfs:label "automatic irrigation"@en ;
+    ns1:IAO_0000115 "Irrigation method with no or just a minimum of manual intervention beside the surveillance. Almost every system can be automated with help of timers, sensors or computers or mechanical appliances."@en ;
+    rdfs:subClassOf ns1:AGRO_00000054 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:ENVO_00000114 oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:ENVO_00000470 a owl:Class ;
+    rdfs:label "irrigation dam"^^xsd:string ;
+    ns1:IAO_0000115 "A dam constructed for the purpose of holding water in a reservoir for irrigation."^^xsd:string ;
+    rdfs:subClassOf ns1:ENVO_00000074 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:ENVO_01000267 rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://bimerr.iot.linkeddata.es/def/weather-new#hasWeatherProperty> ;
+            owl:someValuesFrom <https://bimerr.iot.linkeddata.es/def/weather#WeatherProperty> ] ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:FOODON_00002137 a owl:Class ;
+    rdfs:label "plant derived soft drink"@en ;
+    oe_source:file "FoodOn" ;
+    oe_source:layer "FoodOn" ;
+    oe_source:ontology ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:IAO_0000104 a owl:Class ;
+    rdfs:label "plan specification",
+        "plan specification"@en ;
+    ns1:IAO_0000111 "plan specification"@en ;
+    ns1:IAO_0000112 "PMID: 18323827.Nat Med. 2008 Mar;14(3):226.New plan proposed to help resolve conflicting medical advice."@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "A directive information entity with action specifications and objective specifications as parts that, when concretized, is realized in a process in which the bearer tries to achieve the objectives by taking the actions specified."@en,
+        "A directive information entity with action specifications and objective specifications as parts, and that may be concretized as a realizable entity that, if realized, is realized in a process in which the bearer tries to achieve the objectives by taking the actions specified."@en ;
+    ns1:IAO_0000116 "2009-03-16: provenance: a term a plan was proposed for OBI (OBI_0000344) , edited by the PlanAndPlannedProcess branch. Original definition was \" a plan is a specification of a process that is realized by an actor to achieve the objective specified as part of the plan\". It has been subsequently moved to IAO where the objective for which the original term was defined was satisfied with the definitionof this, different, term."@en,
+        "2014-03-31: A plan specification can have other parts, such as conditional specifications."@en,
+        "Alternative previous definition: a plan is a set of instructions that specify how an objective should be achieved"@en ;
+    ns1:IAO_0000117 "Alan Ruttenberg"@en ;
+    ns1:IAO_0000119 "OBI Plan and Planned Process branch"@en,
+        "OBI_0000344"@en ;
+    ns1:IAO_0000412 ns1:cob.owl,
+        ns1:obi.owl,
+        ns1:ons.owl ;
+    rdfs:comment """2/3/2009 Comment from OBI review.
+
+Action specification not well enough specified.
+Conditional specification not well enough specified.
+Question whether all plan specifications have objective specifications.
+
+Request that IAO either clarify these or change definitions not to use them"""@en ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:layer "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+sosa:ObservableProperty oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ssn:System oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ssn:hasInput rdfs:subPropertyOf owl:topObjectProperty .
+
+ssn:hasOutput rdfs:subPropertyOf owl:topObjectProperty .
+
+<https://bimerr.iot.linkeddata.es/def/weather-new#hasWeatherProperty> a owl:ObjectProperty ;
+    rdfs:label "has weather property" ;
+    rdfs:comment "This property indicates that the atmosphere can have different weather-related properties, such as temperature, wind, humidity, etc." ;
+    rdfs:domain ns1:ENVO_01000267 ;
+    rdfs:range <https://bimerr.iot.linkeddata.es/def/weather#WeatherProperty> .
+
+<https://gs1.org/voc/CertificationDetails> rdfs:comment """gs1-new: The certification details contains a number of properties. See: https://www.gs1.org/voc/CertificationDetails. We propose a few changes to these properties:
+- property gs1:certificationAgency: replace the range of this property from a string to the class of certificate standard owners. For now, we have added the class ploutos:CertificateStandardOwner to the range.
+- property gs1:certificationIdentification: gs1-new: replace the range of this property from a string to the class of certificate identifiers. For now, we have added the class ploutos:AuthoritySpecificCertificateIdentifier to the range.
+- property gs1certificationAgencyURL: change the range to a string instead of an organization. The gs1:certificationAgency needs to have the range of the class of organizations that own a certification standard. This property only needs to point to a string containing the URL of the organization.
+- add a property named gs1:certificateConformityAssessmentOrganization that contains as range the organization that performed the conformity assessment checks for the certificate, this organization includes the specific certificate auditor/reviewer/issuer roles."""@en,
+        "gs1-new: We propose to rename this concept to gs1:Certificate as this more intuitively represents the class of certifications issues for an organization, place or product."@en .
+
+<https://saref.etsi.org/saref4agri-new/CropCycle> a owl:Class ;
+    rdfs:comment "1: This class represents the set of crop cycles. A crop cycle is a single cycle of cultivating a crop from sowing till harvesting. For a multiyear plant or crop, a crop cycle is the period between first leaving until harvesting.",
+        "2: A crop cycle has various attributes, such as the parcel on which the crop is being cultivated as well as various dates, such as first leaves date, blossoming date and fruiting date.",
+        "3: A s4agri:Crop is equivalent to the class obo:PO_0000003, which contains all or most plant varieties." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasToponym> ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasStartDatetime> ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasFirstLeavesDate> ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasEndDatetime> ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasBlossomingDate> ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasFruitingDate> ],
+        [ a owl:Restriction ;
+            owl:onClass <https://saref.etsi.org/saref4agri/Crop> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri/contains> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri-new/FarmAssociation> a owl:Class ;
+    rdfs:comment "This class represents the set of organizations to which a farm and its farmer can be associated. A farm/farmer might belong to a larger conglomerate of cooperating farms." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri-new/hasAdministrator> a owl:DatatypeProperty ;
+    rdfs:label "has administrator" ;
+    rdfs:comment "1: This property expresses the administrator of the parcel, which can be someone else than the farmer that owns the parcel.",
+        "2: For now, this is modelled for simplicity as a string that contains the name of the administrator. In the future, this can be replaced by a class person with more properties than just the name." ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasArea> a owl:DatatypeProperty ;
+    rdfs:label "has area" ;
+    rdfs:comment "This property expresses the area of a flat object such as a parcel or field on the land in hectares" ;
+    rdfs:range xsd:float .
+
+<https://saref.etsi.org/saref4agri-new/hasBlossomingDate> a owl:DatatypeProperty ;
+    rdfs:label "has blossoming date" ;
+    rdfs:range xsd:dateTime .
+
+<https://saref.etsi.org/saref4agri-new/hasCost> a owl:ObjectProperty ;
+    rdfs:label "has cost" ;
+    rdfs:comment "Here we make the link to the Ontology of units of Measure and enable classes to have a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> .
+
+<https://saref.etsi.org/saref4agri-new/hasCropVariety> a owl:DatatypeProperty ;
+    rdfs:label "has crop variety" ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasCultivator> a owl:DatatypeProperty ;
+    rdfs:label "has cultivator" ;
+    rdfs:comment "1: This property expresses the cultivator of the parcel, which can be someone else than the farmer that owns the parcel, and takes care of the cultivation of the crop from seeding to harvesting.",
+        "2: For now, this is modelled for simplicity as a string that contains the name of the cultivator. In the future, this can be replaced by a class person with more properties than just the name." ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasCycle> a owl:ObjectProperty ;
+    rdfs:label "has cycle" ;
+    rdfs:comment "This is the property that expresses the relationship between a parcel and multiple crop cycles." .
+
+<https://saref.etsi.org/saref4agri-new/hasFarmType> a owl:DatatypeProperty ;
+    rdfs:label "has farm type" ;
+    rdfs:comment "This property indicates the type of a farm in the form of a string. Types can be: arable, animal, horticulture, greenhouse, etc." ;
+    rdfs:domain <https://saref.etsi.org/saref4agri/Farm> ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasFirstLeavesDate> a owl:DatatypeProperty ;
+    rdfs:label "has first leaves date" ;
+    rdfs:range xsd:dateTime .
+
+<https://saref.etsi.org/saref4agri-new/hasFruitingDate> a owl:DatatypeProperty ;
+    rdfs:label "has fruiting date" ;
+    rdfs:range xsd:dateTime .
+
+<https://saref.etsi.org/saref4agri-new/hasIrrigationType> a owl:DatatypeProperty ;
+    rdfs:label "has irrigation type" ;
+    rdfs:domain <https://saref.etsi.org/saref4agri-new/IrrigationSystem> ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasNumberOfSprinklers> a owl:DatatypeProperty ;
+    rdfs:label "has number of sprinklers" ;
+    rdfs:domain <https://saref.etsi.org/saref4agri-new/IrrigationSystem> ;
+    rdfs:range xsd:integer .
+
+<https://saref.etsi.org/saref4agri-new/hasNumberOfSprinklersPerPlant> a owl:DatatypeProperty ;
+    rdfs:label "has number of sprinklers per plant" ;
+    rdfs:domain <https://saref.etsi.org/saref4agri-new/IrrigationSystem> ;
+    rdfs:range xsd:integer .
+
+<https://saref.etsi.org/saref4agri-new/hasNutrientConcentration> a owl:ObjectProperty ;
+    rdfs:label "has nutrient concentration" .
+
+<https://saref.etsi.org/saref4agri-new/hasProducedYield> a owl:ObjectProperty ;
+    rdfs:label "has produced yield" ;
+    rdfs:comment "This property represents the amount of yield that is produced by an operation in terms of a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> .
+
+<https://saref.etsi.org/saref4agri-new/hasSeedRate> a owl:DatatypeProperty ;
+    rdfs:label "has seed rate" ;
+    rdfs:comment "This property represents the quantity of seed of a crop that is required per hectare of land to sow for optimum crop production" ;
+    rdfs:domain ns1:PO_0000003 ;
+    rdfs:range xsd:integer .
+
+<https://saref.etsi.org/saref4agri-new/hasSprinklerFlow> a owl:DatatypeProperty ;
+    rdfs:label "has sprinkler flow" ;
+    rdfs:comment "this property indicates the flow of water through the sprinklers of an irrigation system in cubic meters per hour (m3/h)" ;
+    rdfs:domain <https://saref.etsi.org/saref4agri-new/IrrigationSystem> ;
+    rdfs:range xsd:float .
+
+<https://saref.etsi.org/saref4agri-new/inRegion> a owl:DatatypeProperty ;
+    rdfs:label "in region" ;
+    rdfs:comment "1: This property expresses the region in which a parcel is located, meaning the county or province of the parcel.",
+        "2: For now, this is modelled as a string for simplicity. In the future, this can be replaced by a class of region with more properties than just the name." ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/isPricePer> a owl:ObjectProperty ;
+    rdfs:label "is price per" ;
+    rdfs:comment "This property represents the unit of the price that needs to be paid for an amount of substance that is applied by an operation in terms of a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Unit> .
+
+<https://saref.etsi.org/saref4agri-new/isProducedPer> a owl:ObjectProperty ;
+    rdfs:label "is produced per" ;
+    rdfs:comment "This property represents the area on which a yield is produced by an operation in terms of a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> .
+
+<https://saref.etsi.org/saref4agri-new/usesAgriculturalMachinery> a owl:ObjectProperty ;
+    rdfs:label "uses agricultural machinery" ;
+    rdfs:comment "This property indicates the kind of agricultural machine that is used for a specific operation" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> ;
+    rdfs:range <https://saref.etsi.org/saref4agri-new/AgriculturalMachine> .
+
+<https://saref.etsi.org/saref4agri-new/usesIrrigationSystem> a owl:ObjectProperty ;
+    rdfs:label "uses irrigation system" ;
+    rdfs:range <https://saref.etsi.org/saref4agri-new/IrrigationSystem> .
+
+<https://saref.etsi.org/saref4agri-new/usesWeatherStation> a owl:ObjectProperty ;
+    rdfs:label "uses weather station" ;
+    rdfs:range <https://saref.etsi.org/saref4agri/WeatherStation> .
+
+<https://saref.etsi.org/saref4agri/Crop> rdfs:comment "s4agri-new: This class represents all kinds of cultivated plants that can be grown on a parcel of a farm or more generically on any type of substrate in any kind of environment. It is thus a superclass of a wide variety of different species."@en,
+        "s4agri-new: We have defined this class to be equivalent to obo:PO_0000003 which is the concept of a \"whole plant\", in the PO classification, which is reused by the FOODON ontology. Thereby, the ploutos:Crop concept automatically inherits all the subclasses defined in the FOODON ontology under PO_0000003."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasCropVariety> ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri/hasName> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasSeedRate> ] ;
+    owl:equivalentClass ns1:PO_0000003 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificCertificateIdentifier> a owl:Class ;
+    rdfs:label "Authority specific certificate identifier" ;
+    rdfs:comment "1: An authority specific certificate identifier is an identifier that is issued by an authority, to identify a certificate." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#ConformityAssessmentOrganization> a owl:Class ;
+    rdfs:label "Conformity assessment organization" ;
+    rdfs:comment "This class represents the set of conformity assessment organizations, such as ControlUnion, SKAL, QMSCert,.... They are responsible for auditing and reviewing the conditions for issuing certifications according to a specific scheme on behalf of a partner in the chain or a governmental organization that requires the specific certificate." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#FertilizationOperation> a owl:Class ;
+    rdfs:label "Fertilization operation" ;
+    rdfs:comment "This class represents the set of operations to fertilize the soil on the land of a farm. It is a specific SoilManagementOperation and uses a fertilizer or a specific type and applies this on an area that is treated. A fertilizer is a chemical or natural substance added to soil or land to increase its fertility." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#usesFertilizer> ;
+            owl:someValuesFrom <https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer> ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasFertilizationType> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasApplicationMethod> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasTreatedArea> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#IrrigationOperation> a owl:Class ;
+    rdfs:label "Irrigation operation" ;
+    rdfs:comment "This class represents the set of operations to irrigate the soil of a parcel of a farm with water. It is a specific SoilManagementOperation." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasCycleDuration> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PestInterventionOperation> a owl:Class ;
+    rdfs:label "Pest intervention operation" ;
+    rdfs:comment "This class represents the set of operations to protect crop against any kind of pest or disease by intervening current pest attacks with pest control methods. It is a specific CropProtectionOperation." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PestMonitoringOperation> a owl:Class ;
+    rdfs:label "Pest monitoring operation" ;
+    rdfs:comment "This class represents the set of operations to protect crop against any kind of pest or disease by trying to monitor the presence of possible pests. It is a specific CropProtectionOperation." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isTargetedTowards> ;
+            owl:someValuesFrom xsd:string ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#PestPreventionOperation> a owl:Class ;
+    rdfs:label "Pest prevention operation" ;
+    rdfs:comment "This class represents the set of operations to protect crop against any kind of pest or disease by trying to prevent pest attacks. It is a specific CropProtectionOperation." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isTargetedTowards> ;
+            owl:someValuesFrom xsd:string ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#duringCropStage> a owl:DatatypeProperty ;
+    rdfs:label "during crop stage" ;
+    rdfs:comment """This property indicates that a crop management operation acts on a crop that is in a certain crop stage. Crop stages can be:
+1: germination;
+2: leaf development;
+3: formation of side shoots;
+4: stem elongation;
+5: vegetative plant parts;
+6: inflorescence emergence;
+7: flowering;
+8: fruit development;
+9: ripening;
+10: senescence.""" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation> ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasActiveSubstance> a owl:DatatypeProperty ;
+    rdfs:label "has active substance" ;
+    rdfs:comment "1: This property is used by instances of class TreatmentMaterial to indicate the active substance in the treatment material.",
+        "2: For now, this is modelled as a string for simplicity. In the future, this can be replaced by a Substance class of which there can be a different types from a vocabulary" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial> ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasApplicationMethod> a owl:DatatypeProperty ;
+    rdfs:label "has application method" ;
+    rdfs:comment "this property defines the type of methods that can be used for crop fertilization, e.g., broadcasting, foliar, placement, and fertigation." ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasAuthoritySpecificOrganisationIdentifier> a owl:ObjectProperty ;
+    rdfs:label "has authority specific organization identifier" ;
+    rdfs:domain <https://gs1.org/voc/Organization> ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier> .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasCommercialName> a owl:DatatypeProperty ;
+    rdfs:label "has commercial name" ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasCycleDuration> a owl:DatatypeProperty ;
+    rdfs:label "has cycle duration" ;
+    rdfs:comment "This property represents the duration of a sprinkling cycle period including the soak time, i.e., the time needed for the water to soak into the soil." ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#IrrigationOperation> ;
+    rdfs:range time:Duration .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasFertilizationType> a owl:DatatypeProperty ;
+    rdfs:label "has fertilization type" ;
+    rdfs:comment "this property defines the type of fertilization that is used, e.g., pre-planting." ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#FertilizationOperation> ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasIdentifier> a owl:DatatypeProperty ;
+    rdfs:label "has identifier" ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasPreHarvestInterval> a owl:DatatypeProperty ;
+    rdfs:label "has preharvest interval" ;
+    rdfs:comment "This property indicates preharvest interval, which is the waiting time between a pesticide application and when a crop can be harvested. During the PHI, the pesticide may be broken down in the plant, or on its surface." ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide> ;
+    rdfs:range time:Duration .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#hasWeatherObservation> a owl:ObjectProperty ;
+    rdfs:label "has weather observation" ;
+    rdfs:comment "This property indicates that an operation can have an observation of a weather phenomenon done during the execution of the operation. Such a weather phenomenon can have influence on the operation and the environment in which the operation is executed." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> <https://saref.etsi.org/saref4agri/WeatherStation> ) ] ;
+    rdfs:range sosa:Observation .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#isJustifiedBecause> a owl:DatatypeProperty ;
+    rdfs:label "is justified because" ;
+    rdfs:comment "This property indicates the reason why a chemical control operation and the use of a certain pesticide is justified" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation> ;
+    rdfs:range xsd:string .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#isProvidedBy> a owl:ObjectProperty ;
+    rdfs:label "is provided by" ;
+    rdfs:comment "This property relates a certificate to the organization that provides the certificate, e.g. GlobalGap, EuroCert, ..." ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier> ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner> .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#responsibleAgent> a owl:ObjectProperty ;
+    rdfs:range foaf:Agent .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#usesFertilizer> a owl:ObjectProperty ;
+    rdfs:label "uses fertilizer" ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer> .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#usesPesticide> a owl:ObjectProperty ;
+    rdfs:label "uses pesticide" ;
+    rdfs:range <https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide> .
+
+ns1:AGRO_00000054 a owl:Class ;
+    rdfs:label "irrigation method"@en ;
+    ns1:IAO_0000115 "A plan specification which describes how water is applied to plants or soil."@en ;
+    rdfs:subClassOf ns1:IAO_0000104 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:ENVO_00001998 a owl:Class ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:NCBITaxon_3716 oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:NCBITaxon_89151 oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:PATO_0000165 a owl:Class ;
+    rdfs:label "time" ;
+    ns1:IAO_0000115 "A quality in which events occur in sequence." ;
+    ns1:IAO_0000412 ns1:pato.owl ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:layer "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+ns1:PO_0000003 oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns3:hasRelatedSynonym a owl:AnnotationProperty ;
+    oe_source:file "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+foaf:Agent a owl:Class ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://gs1.org/voc/Organization> rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasAuthoritySpecificOrganisationIdentifier> ;
+            owl:someValuesFrom <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier> ] ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri-new/hasAppliedAmount> a owl:ObjectProperty ;
+    rdfs:label "has applied amount" ;
+    rdfs:comment "This property represents the amount of substance that is applied by an operation in terms of a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> .
+
+<https://saref.etsi.org/saref4agri-new/hasEndDatetime> a owl:DatatypeProperty ;
+    rdfs:label "has end datetime" ;
+    rdfs:range xsd:dateTime .
+
+<https://saref.etsi.org/saref4agri-new/hasGreenhouseGasEmission> a owl:ObjectProperty ;
+    rdfs:label "has greenhouse gas emission" ;
+    rdfs:comment "This property indicates that a farm or a machine can have an estimation of the total greenhouse gas emission during a time period of usually a year. The emission is expressed in terms of the amount of kilograms of carbon equivalent per ton of product produced by the farm." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <https://saref.etsi.org/saref4agri/Farm> <https://saref.etsi.org/saref4agri-new/AgriculturalMachine> ) ] ;
+    rdfs:range sosa:Observation .
+
+<https://saref.etsi.org/saref4agri-new/hasStartDatetime> a owl:DatatypeProperty ;
+    rdfs:label "has start datetime" ;
+    rdfs:range xsd:dateTime .
+
+<https://saref.etsi.org/saref4agri-new/hasToponym> a owl:DatatypeProperty ;
+    rdfs:label "has toponym" ;
+    rdfs:comment "This property expresses the toponym of a parcel, meaning the name of the parcel as it is used by the locals" ;
+    rdfs:range xsd:string .
+
+<https://saref.etsi.org/saref4agri-new/hasTreatedArea> a owl:ObjectProperty ;
+    rdfs:label "has treated area" ;
+    rdfs:comment "Here we make the link to the Ontology of units of Measure and enable classes to have a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> .
+
+<https://saref.etsi.org/saref4agri-new/isAppliedPer> a owl:ObjectProperty ;
+    rdfs:label "is applied per" ;
+    rdfs:comment "This property represents the area to which an amount of substance is applied by an operation in terms of a measure with a numerical value and a unit" ;
+    rdfs:range <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> .
+
+<https://saref.etsi.org/saref4agri/Farm> rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasFarmType> ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/usesWeatherStation> ;
+            owl:someValuesFrom <https://saref.etsi.org/saref4agri/WeatherStation> ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasGreenhouseGasEmission> ;
+            owl:someValuesFrom sosa:Observation ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri/Parcel> rdfs:comment "1: This class represents the set of parcels. A parcel is a plot of land, usually a division of a larger area."@en,
+        "2: A parcel has various attributes, such as an area, a region, a toponym and an administrator. In addition, the crop that is being cultivated on the parcel has various dates, such as first leaves date, blossoming date and fruiting date. Last but not least, various systems can be used on the parcel for cultivation, such as an irrigation system."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasToponym> ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:float ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasArea> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasAdministrator> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/inRegion> ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasCycle> ;
+            owl:someValuesFrom <https://saref.etsi.org/saref4agri-new/CropCycle> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <https://saref.etsi.org/saref4agri-new/IrrigationSystem> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/usesIrrigationSystem> ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasCultivator> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        ns1:ENVO_00000114 ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificOrganisationIdentifier> a owl:Class ;
+    rdfs:label "Authority specific organisation identifier" ;
+    rdfs:comment "An authority specific identifier is an identifier that is issued by an authority, to identify an organisation. For instance, this can be a GlobalGapNumber: a GGN is a 13-digit number that uniquely identifies each producer and individual member of a producer group in the GLOBALG.A.P. Database. The GGN matches the Global Location Number specification of GS1." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#Fertilizer> a owl:Class ;
+    rdfs:label "fertilizer" ;
+    rdfs:comment "1: This represents the class of fertilizers that are used in fertilization operations to give nutrients to soil, water or another substrate. The FreeDictionary defines it as: \"any of a large number of natural and synthetic materials, including manure and nitrogen, phosphorus, and potassium compounds, spread on or worked into soil to increase its capacity to support plant growth\".",
+        "2: The property hasNutrientConcentration relates to an om:Percentage that has a value and a \"phenomenon\" that indicates for which nutrient the percentage holds. Please check the obo:CHEBI list of concepts to find the correct nutrient to be instantiated." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasNutrientConcentration> ;
+            owl:someValuesFrom <http://www.ontology-of-units-of-measure.org/resource/om-2/Percentage> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#isOperatedOn> a owl:ObjectProperty ;
+    rdfs:label "is operated on" ;
+    rdfs:domain <https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> .
+
+ns3:hasExactSynonym a owl:AnnotationProperty ;
+    oe_source:file "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+owl:Thing oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#AuthoritySpecificIdentifier> a owl:Class ;
+    rdfs:label "Authority specific identifier" ;
+    rdfs:comment "An authority specific identifier is an identifier that is issued by an authority, to identify an entity that is authorised by the authority, e.g. an organization to be certified or a certificate issued by the authority." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass <https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner> ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isProvidedBy> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasIdentifier> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        owl:Thing ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#CertificateStandardOwner> a owl:Class ;
+    rdfs:label "Certificate standard owner" ;
+    rdfs:comment "1: This class represents the set of organizations that own certificate standards, such as GlobalGAP or EuroCert. They are also responsible for providing access to certificates that are issued by a conformity assessment organisation after auditing and reviewing the certified object.",
+        "2: This class is a subclass of ploutos:AgrifoodChainActor and thus a subclass of gs1:Organization. Consequently, it also contains the properties for a supply chain actor." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#ChemicalControlOperation> a owl:Class ;
+    rdfs:label "Crop protection operation" ;
+    rdfs:comment "This class represents the set of operations to protect crop against any kind of pest or disease. It is a specific PestInterventionOperation and uses a specific pesticide with a treatment material is meant for pest prevention, pest monitoring and pest intervention." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasAppliedAmount> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/isAppliedPer> ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#usesPesticide> ;
+            owl:someValuesFrom <https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide> ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasTreatedArea> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isJustifiedBecause> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#PestInterventionOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#CropProtectionOperation> a owl:Class ;
+    rdfs:label "Crop protection operation" ;
+    rdfs:comment "This class represents the set of operations to protect crop against any kind of pest or disease. It is a specific CropManagementOperation and is meant for pest prevention, pest monitoring and pest intervention." ;
+    rdfs:subClassOf <https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#Pesticide> a owl:Class ;
+    rdfs:label "pesticide" ;
+    rdfs:comment "This class represents the set of pesticides. A pesticide is a substance that is meant to control pests. The FreeDictionary defines it as: \"A substance or agent used to kill pests, such as unwanted or harmful insects, rodents, or weeds\"." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:time ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasPreHarvestInterval> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#ProductOperation> a owl:Class ;
+    rdfs:comment "An operation on a product where it changes in a meaningful way, e.g., packaging,"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty ssn:hasInput ;
+            owl:someValuesFrom <https://gs1.org/voc/Product> ],
+        [ a owl:Restriction ;
+            owl:onProperty ssn:hasOutput ;
+            owl:someValuesFrom <https://gs1.org/voc/Product> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#isTargetedTowards> a owl:DatatypeProperty ;
+    rdfs:label "is targeted towards" ;
+    rdfs:comment "1: This property expresses the organism towards which a pest prevention operation or a treatment material is targeted, e.g. late blight",
+        "2: For now, this is modelled for simplicity as a string that contains the name of the targeted organism. In the future, this can be replaced by a class Organisms with more properties than just the name." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial> <https://www.tno.nl/agrifood/ontology/ploutos/common#PestPreventionOperation> <https://www.tno.nl/agrifood/ontology/ploutos/common#PestMonitoringOperation> ) ] ;
+    rdfs:range xsd:string .
+
+ns1:AGRO_00010126 a owl:Class ;
+    rdfs:label "irrigation date"^^xsd:string ;
+    ns1:IAO_0000115 "The time of a irrigation process"^^xsd:string ;
+    rdfs:subClassOf ns1:PATO_0000165 ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+ns1:IAO_0000115 a owl:AnnotationProperty ;
+    rdfs:label "definition",
+        "textual definition",
+        "definition"@en ;
+    ns1:IAO_0000111 "definition",
+        "textual definition",
+        "definition"@en ;
+    ns1:IAO_0000114 ns1:IAO_0000122 ;
+    ns1:IAO_0000115 "A property representing the English language definitions of what NCI means by the concept. They may also include information about the definition's source and attribution in a form that can easily be interpreted by software.",
+        "English language definitions of what NCI means by the concept. These are limited to 1024 characters. They may also include information about the definition's source and attribution in a form that can easily be interpreted by software.",
+        "The official OBI definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en,
+        "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en ;
+    ns1:IAO_0000116 """2012-04-05: 
+Barry Smith
+
+The official OBI definition, explaining the meaning of a class or property: 'Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions'  is terrible.
+
+Can you fix to something like:
+
+A statement of necessary and sufficient conditions explaining the meaning of an expression referring to a class or property.
+
+Alan Ruttenberg
+
+Your proposed definition is a reasonable candidate, except that it is very common that necessary and sufficient conditions are not given. Mostly they are necessary, occasionally they are necessary and sufficient or just sufficient. Often they use terms that are not themselves defined and so they effectively can't be evaluated by those criteria. 
+
+On the specifics of the proposed definition:
+
+We don't have definitions of 'meaning' or 'expression' or 'property'. For 'reference' in the intended sense I think we use the term 'denotation'. For 'expression', I think we you mean symbol, or identifier. For 'meaning' it differs for class and property. For class we want documentation that let's the intended reader determine whether an entity is instance of the class, or not. For property we want documentation that let's the intended reader determine, given a pair of potential relata, whether the assertion that the relation holds is true. The 'intended reader' part suggests that we also specify who, we expect, would be able to understand the definition, and also generalizes over human and computer reader to include textual and logical definition. 
+
+Personally, I am more comfortable weakening definition to documentation, with instructions as to what is desirable. 
+
+We also have the outstanding issue of how to aim different definitions to different audiences. A clinical audience reading chebi wants a different sort of definition documentation/definition from a chemistry trained audience, and similarly there is a need for a definition that is adequate for an ontologist to work with.  """@en ;
+    ns1:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    ns1:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy ns1:iao.owl ;
+    oe_source:file "AgrO",
+        "FoodOn" ;
+    oe_source:ontology ns1:agro-edit.owl,
+        ns1:foodon.owl ;
+    oe_source:version "2025-12-30",
+        "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl",
+        "http://purl.obolibrary.org/obo/foodon/releases/2025-12-30/foodon.owl" .
+
+<https://saref.etsi.org/saref4agri-new/AgriculturalMachine> a owl:Class ;
+    rdfs:label "Agricultural machine"@en ;
+    rdfs:comment "This class represents the set of all agricultural machines that are used on the farm"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasGreenhouseGasEmission> ;
+            owl:someValuesFrom sosa:Observation ],
+        owl:Thing ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#CropManagementOperation> a owl:Class ;
+    rdfs:comment "1: This is the class of crop management operations in which the crop/plant is being treated to enhance the performance, e.g. a crop protection operation or pruning operation",
+        """2: The actsOnCropStage property indicates that the crop management operation acts on a crop that is in a certain crop stage. Crop stages can be:
+1: germination;
+2: leaf development;
+3: formation of side shoots;
+4: stem elongation;
+5: vegetative plant parts;
+6: inflorescence emergence;
+7: flowering;
+8: fruit development;
+9: ripening;
+10: senescence.""" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#duringCropStage> ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isOperatedOn> ;
+            owl:someValuesFrom <https://saref.etsi.org/saref4agri/Parcel> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#TreatmentMaterial> a owl:Class ;
+    rdfs:label "Treatment material" ;
+    rdfs:comment "This class represents all material or substances that can be used on a parcel, i.e. in the soil or on the crop, e.g. fertilizers, pesticides, but also water" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasCommercialName> ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isTargetedTowards> ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasActiveSubstance> ;
+            owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasCost> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Unit> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/isPricePer> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        owl:Thing ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#AgrifoodChainActor> a owl:Class ;
+    rdfs:label "Agrifood chain actor" ;
+    rdfs:comment "This class represents all organizations acting in the agrifood supply chain." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri/hasName> ],
+        <https://gs1.org/voc/Organization> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#SoilManagementOperation> a owl:Class ;
+    rdfs:comment "1: This is the class of soil management operations in which certain material is applied to the soil an a parcel to enhance the performance, e.g. a fertilization operation, a spraying operation or an irrigation operation",
+        "2: Wikipedia says: soil management is the application of operations, practices, and treatments to protect soil and enhance its performance (such as soil fertility or soil mechanics). It includes soil conservation, soil amendment, and optimal soil health. See: https://en.wikipedia.org/wiki/Soil_management" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Measure> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasAppliedAmount> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#isOperatedOn> ;
+            owl:someValuesFrom <https://saref.etsi.org/saref4agri/Parcel> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/isAppliedPer> ],
+        <https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://saref.etsi.org/saref4agri-new/IrrigationSystem> a owl:Class ;
+    rdfs:label "Irrigation system" ;
+    rdfs:comment "This class represents all kind of irrigation systems that are used to irrigate the soil of a parcel on a farm." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:integer ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasNumberOfSprinklers> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:integer ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasNumberOfSprinklersPerPlant> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onDataRange xsd:float ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasSprinklerFlow> ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:string ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasIrrigationType> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        ssn:System ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+<https://www.tno.nl/agrifood/ontology/ploutos/common#Operation> a owl:Class ;
+    rdfs:comment "An operation is a set of actions on an object performed by a responsible agent during a specific time interval" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onDataRange xsd:dateTime ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasEndDatetime> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:dateTime ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/hasStartDatetime> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#hasWeatherObservation> ;
+            owl:someValuesFrom sosa:Observation ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+            owl:onClass <https://saref.etsi.org/saref4agri-new/AgriculturalMachine> ;
+            owl:onProperty <https://saref.etsi.org/saref4agri-new/usesAgriculturalMachinery> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass foaf:Agent ;
+            owl:onProperty <https://www.tno.nl/agrifood/ontology/ploutos/common#responsibleAgent> ] ;
+    oe_source:layer "ploutos.ttl [0efa4697]" .
+
+ns1:ENVO_00000074 a owl:Class ;
+    rdfs:label "dam"^^xsd:string ;
+    ns1:IAO_0000115 "A barrier constructed across a watercourse to control the flow or raise the level of water."^^xsd:string ;
+    ns3:hasExactSynonym "DAM"^^xsd:string,
+        "Dam"^^xsd:string,
+        "dam"^^xsd:string ;
+    ns3:hasRelatedSynonym "barrage"^^xsd:string,
+        "dam site"^^xsd:string ;
+    oe_source:file "AgrO" ;
+    oe_source:layer "AgrO" ;
+    oe_source:ontology ns1:agro-edit.owl ;
+    oe_source:version "http://purl.obolibrary.org/obo/agro/releases/2022-11-02/agro.owl" .
+
+<https://gs1.org/voc/TypeCode> oe_source:layer "ploutos.ttl [0efa4697]" .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "USGS:SDTS"^^xsd:string ;
+    owl:annotatedProperty ns3:hasRelatedSynonym ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "barrage"^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "https://en.wikipedia.org/wiki/Dam#By_purpose"^^xsd:string ;
+    owl:annotatedProperty ns1:IAO_0000115 ;
+    owl:annotatedSource ns1:ENVO_00000470 ;
+    owl:annotatedTarget "A dam constructed for the purpose of holding water in a reservoir for irrigation."^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "NASA:earthrealm"^^xsd:string ;
+    owl:annotatedProperty ns3:hasExactSynonym ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "Dam"^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "USGS:SDTS"^^xsd:string ;
+    owl:annotatedProperty ns1:IAO_0000115 ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "A barrier constructed across a watercourse to control the flow or raise the level of water."^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "PATOC:GVG"^^xsd:string ;
+    owl:annotatedProperty ns1:IAO_0000115 ;
+    owl:annotatedSource ns1:PATO_0000165 ;
+    owl:annotatedTarget "A quality in which events occur in sequence." .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "USGS:SDTS"^^xsd:string ;
+    owl:annotatedProperty ns3:hasExactSynonym ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "DAM"^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "ADL:FTT"^^xsd:string ;
+    owl:annotatedProperty ns3:hasRelatedSynonym ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "dam site"^^xsd:string .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "http://www.sswm.info/content/automatic-irrigation" ;
+    owl:annotatedProperty ns1:IAO_0000115 ;
+    owl:annotatedSource ns1:AGRO_00000409 ;
+    owl:annotatedTarget "Irrigation method with no or just a minimum of manual intervention beside the surveillance. Almost every system can be automated with help of timers, sensors or computers or mechanical appliances."@en .
+
+[] a owl:Axiom ;
+    ns3:hasDbXref "Geonames:feature"^^xsd:string ;
+    owl:annotatedProperty ns3:hasExactSynonym ;
+    owl:annotatedSource ns1:ENVO_00000074 ;
+    owl:annotatedTarget "dam"^^xsd:string .
+
